@@ -1,0 +1,43 @@
+{
+  "id": 1381,
+  "print_date": "2026-11-30",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "SELL",
+      "members": [
+        "HAWK",
+        "MOVE",
+        "PEDDLE",
+        "VEND"
+      ]
+    },
+    {
+      "title": "NEWSPAPER SECTIONS",
+      "members": [
+        "CITY",
+        "OPINION",
+        "SPORTS",
+        "STYLE"
+      ]
+    },
+    {
+      "title": "THEY HAVE EYE MASKS",
+      "members": [
+        "BANDIT",
+        "RACCOON",
+        "ROBIN",
+        "ZORRO"
+      ]
+    },
+    {
+      "title": "___ DIVE",
+      "members": [
+        "DUMPSTER",
+        "SCUBA",
+        "STAGE",
+        "SWAN"
+      ]
+    }
+  ]
+}
