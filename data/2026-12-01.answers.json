@@ -1,0 +1,43 @@
+{
+  "id": 1393,
+  "print_date": "2026-12-01",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "HOME ELECTRONICS",
+      "members": [
+        "DVR",
+        "PC",
+        "TABLET",
+        "TV"
+      ]
+    },
+    {
+      "title": "ROUND FLAT THINGS WITH A HOLE IN THE MIDDLE",
+      "members": [
+        "CD",
+        "LP",
+        "SEQUIN",
+        "WASHER"
+      ]
+    },
+    {
+      "title": "LETTERS THAT SOUND LIKE A WORD",
+      "members": [
+        "NME",
+        "NV",
+        "QT",
+        "XL"
+      ]
+    },
+    {
+      "title": "WORDS BEFORE \"TOWN\" IN U.S. GEOGRAPHIC NICKNAMES",
+      "members": [
+        "BEAN",
+        "CHI",
+        "MO",
+        "TINSEL"
+      ]
+    }
+  ]
+}
