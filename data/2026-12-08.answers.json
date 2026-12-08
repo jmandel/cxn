@@ -1,0 +1,43 @@
+{
+  "id": 1391,
+  "print_date": "2026-12-08",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "EXTEND WITH EFFORT",
+      "members": [
+        "CRANE",
+        "REACH",
+        "STRAIN",
+        "STRETCH"
+      ]
+    },
+    {
+      "title": "THINGS WITH NUMBERED BUTTONS",
+      "members": [
+        "ATM",
+        "CALCULATOR",
+        "ELEVATOR",
+        "TELEPHONE"
+      ]
+    },
+    {
+      "title": "COFFEE-MAKING VERBS",
+      "members": [
+        "BREW",
+        "GRIND",
+        "MEASURE",
+        "POUR"
+      ]
+    },
+    {
+      "title": "STARTING WITH TABLEWARE",
+      "members": [
+        "CUPID",
+        "FORKLIFT",
+        "PLATEAU",
+        "SPOONERISM"
+      ]
+    }
+  ]
+}
