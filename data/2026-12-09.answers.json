@@ -1,0 +1,43 @@
+{
+  "id": 1399,
+  "print_date": "2026-12-09",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "GLIMPSE",
+      "members": [
+        "GANDER",
+        "GLANCE",
+        "LOOK",
+        "PEEP"
+      ]
+    },
+    {
+      "title": "SCUBA GEAR",
+      "members": [
+        "FINS",
+        "MASK",
+        "REGULATOR",
+        "TANK"
+      ]
+    },
+    {
+      "title": "ZODIAC SYMBOLS",
+      "members": [
+        "BULL",
+        "LION",
+        "RAM",
+        "SCALES"
+      ]
+    },
+    {
+      "title": "SILLY ___",
+      "members": [
+        "BILLY",
+        "GOOSE",
+        "PUTTY",
+        "STRING"
+      ]
+    }
+  ]
+}
