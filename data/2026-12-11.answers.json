@@ -1,0 +1,43 @@
+{
+  "id": 1402,
+  "print_date": "2026-12-11",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "NOBLE TITLES",
+      "members": [
+        "COUNT",
+        "DUKE",
+        "EARL",
+        "LORD"
+      ]
+    },
+    {
+      "title": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+      "members": [
+        "DOTTED",
+        "EIGHTH",
+        "HALF",
+        "WHOLE"
+      ]
+    },
+    {
+      "title": "CONSPICUOUS",
+      "members": [
+        "GROSS",
+        "MARKED",
+        "OBVIOUS",
+        "PATENT"
+      ]
+    },
+    {
+      "title": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+      "members": [
+        "CAUTIOUS",
+        "DELICATE",
+        "GENT",
+        "GINGER"
+      ]
+    }
+  ]
+}
