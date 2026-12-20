@@ -1,0 +1,43 @@
+{
+  "id": 1407,
+  "print_date": "2026-12-20",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "BALLPARK AREAS",
+      "members": [
+        "BLEACHERS",
+        "BULLPEN",
+        "DUGOUT",
+        "MOUND"
+      ]
+    },
+    {
+      "title": "LIP MAKEUP FORMATS",
+      "members": [
+        "CRAYON",
+        "GLOSS",
+        "LINER",
+        "STAIN"
+      ]
+    },
+    {
+      "title": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+      "members": [
+        "ANGEL",
+        "CLIPPER",
+        "KING",
+        "RAM"
+      ]
+    },
+    {
+      "title": "STARTING WITH MINOR IMPERFECTIONS",
+      "members": [
+        "CHIPMUNK",
+        "DENTIST",
+        "DINGHY",
+        "NICKEL"
+      ]
+    }
+  ]
+}
