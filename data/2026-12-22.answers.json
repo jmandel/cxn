@@ -1,0 +1,43 @@
+{
+  "id": 1423,
+  "print_date": "2026-12-22",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "DEAL WITH",
+      "members": [
+        "ADDRESS",
+        "FIELD",
+        "HANDLE",
+        "TACKLE"
+      ]
+    },
+    {
+      "title": "BOXING PUNCHES",
+      "members": [
+        "CROSS",
+        "HOOK",
+        "JAB",
+        "UPPERCUT"
+      ]
+    },
+    {
+      "title": "INTERFACE CONTROLS",
+      "members": [
+        "BUTTON",
+        "KNOB",
+        "SLIDER",
+        "SWITCH"
+      ]
+    },
+    {
+      "title": "___SHOT",
+      "members": [
+        "HOT",
+        "MOON",
+        "RIM",
+        "SNAP"
+      ]
+    }
+  ]
+}
