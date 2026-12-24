@@ -1,0 +1,43 @@
+{
+  "id": 1420,
+  "print_date": "2026-12-24",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "STRETCH OF TIME",
+      "members": [
+        "CHAPTER",
+        "PERIOD",
+        "PHASE",
+        "STAGE"
+      ]
+    },
+    {
+      "title": "THINGS CALCULATED IN GEOMETRY",
+      "members": [
+        "ANGLE",
+        "AREA",
+        "LENGTH",
+        "VOLUME"
+      ]
+    },
+    {
+      "title": "BREADMAKING VERBS",
+      "members": [
+        "BAKE",
+        "KNEAD",
+        "PROOF",
+        "SCORE"
+      ]
+    },
+    {
+      "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+      "members": [
+        "CLOCKWISE",
+        "INSPIRATIONAL",
+        "MASSAGE",
+        "ULTRASOUND"
+      ]
+    }
+  ]
+}
