@@ -1,0 +1,43 @@
+{
+  "id": 1417,
+  "print_date": "2026-12-26",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "NEGATIVE PREFIXES",
+      "members": [
+        "ANTI",
+        "DIS",
+        "NON",
+        "UN"
+      ]
+    },
+    {
+      "title": "MOVE UP AND DOWN",
+      "members": [
+        "BOB",
+        "BOP",
+        "BOUNCE",
+        "NOD"
+      ]
+    },
+    {
+      "title": "KINDS OF JEANS",
+      "members": [
+        "BLUE",
+        "BOYFRIEND",
+        "MOM",
+        "SKINNY"
+      ]
+    },
+    {
+      "title": "UNIT OF A POTATO-BASED SNACK",
+      "members": [
+        "CHIP",
+        "FRY",
+        "SKIN",
+        "TOT"
+      ]
+    }
+  ]
+}
