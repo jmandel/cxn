@@ -1,0 +1,43 @@
+{
+  "id": 1432,
+  "print_date": "2026-12-28",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "SMALL BIT OF LIQUID",
+      "members": [
+        "BEAD",
+        "DROP",
+        "GLOBULE",
+        "TEAR"
+      ]
+    },
+    {
+      "title": "THINGS SUSPENDED OVERHEAD",
+      "members": [
+        "CHANDELIER",
+        "MISTLETOE",
+        "MOBILE",
+        "PIÑATA"
+      ]
+    },
+    {
+      "title": "STRUCTURAL SUPPORTS",
+      "members": [
+        "BRACE",
+        "POST",
+        "STRUT",
+        "STUD"
+      ]
+    },
+    {
+      "title": "EMBROIDERY SUPPLIES",
+      "members": [
+        "FABRIC",
+        "FLOSS",
+        "HOOP",
+        "NEEDLE"
+      ]
+    }
+  ]
+}
