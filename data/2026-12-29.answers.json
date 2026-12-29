@@ -1,0 +1,43 @@
+{
+  "id": 1422,
+  "print_date": "2026-12-29",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "FRUITS",
+      "members": [
+        "CHERRY",
+        "GRAPE",
+        "ORANGE",
+        "PLUM"
+      ]
+    },
+    {
+      "title": "THINGS PASSED DOWN THROUGH GENERATIONS",
+      "members": [
+        "GENE",
+        "HEIRLOOM",
+        "SURNAME",
+        "TRADITION"
+      ]
+    },
+    {
+      "title": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+      "members": [
+        "BIRDMAN",
+        "GRAVITY",
+        "PARASITE",
+        "ROMA"
+      ]
+    },
+    {
+      "title": "STARTING WITH COMPLAINING WORDS",
+      "members": [
+        "BEEFSTEAK",
+        "CARPET",
+        "MOANA",
+        "OBJECTIVITY"
+      ]
+    }
+  ]
+}
