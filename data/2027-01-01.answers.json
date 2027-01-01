@@ -1,0 +1,43 @@
+{
+  "id": 1410,
+  "print_date": "2027-01-01",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "INVIGORATING ADJECTIVES",
+      "members": [
+        "BRIGHT",
+        "CLEAN",
+        "CRISP",
+        "FRESH"
+      ]
+    },
+    {
+      "title": "PARTS OF A MAP",
+      "members": [
+        "COMPASS",
+        "INSET",
+        "LEGEND",
+        "SCALE"
+      ]
+    },
+    {
+      "title": "BUTTONS ON A STOPWATCH",
+      "members": [
+        "LAP",
+        "RESET",
+        "START",
+        "STOP"
+      ]
+    },
+    {
+      "title": "ANAGRAMS",
+      "members": [
+        "LEAST",
+        "SLATE",
+        "STEAL",
+        "TALES"
+      ]
+    }
+  ]
+}
