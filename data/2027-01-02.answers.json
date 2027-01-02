@@ -1,0 +1,43 @@
+{
+  "id": 1427,
+  "print_date": "2027-01-02",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "FLUB",
+      "members": [
+        "BLOW",
+        "BOBBLE",
+        "BUMBLE",
+        "MUFF"
+      ]
+    },
+    {
+      "title": "KINDS OF JARS",
+      "members": [
+        "COOKIE",
+        "MASON",
+        "SWEAR",
+        "TIP"
+      ]
+    },
+    {
+      "title": "WOODWORKING TRADES",
+      "members": [
+        "CARPENTER",
+        "COOPER",
+        "JOINER",
+        "LUTHIER"
+      ]
+    },
+    {
+      "title": "___MOON GETAWAYS",
+      "members": [
+        "BABY",
+        "BUDDY",
+        "HONEY",
+        "MINI"
+      ]
+    }
+  ]
+}
